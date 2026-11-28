@@ -1,6 +1,7 @@
-NADPIS;Základy Scratche – lehký test
+TRIDA;2
 PREDMET;Informatika
-[A]
+NADPIS;Základy Scratche – lehký test
+
 ABCD;1;Co je Scratch?;Textový editor pro psaní dopisů;Programovací prostředí pro skládání bloků*;Program na kreslení tabulek;Internetový vyhledávač
 ABCD;1;Jak se ve Scratchi skládá program?;Psaním dlouhých textových příkazů;Kreslením obrázků;Spojováním barevných bloků*;Zadáváním čísel do tabulky
 ABCD;1;Jak se nazývá objekt, který vykonává příkazy?;Postava*;Písmo;Soubor;Okno
