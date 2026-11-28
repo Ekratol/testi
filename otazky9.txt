@@ -1,6 +1,6 @@
 PREDMET;Informatika
 TRIDA;2
-NADPIS; Scratch - Souřadnice, ovládání, zprávy, podmínky a animace
+NADPIS; Informatika 2. stupeň - Scratch - Souřadnice, ovládání, zprávy, podmínky a animace
 
 [VARIANTA A]
 ABCD; 1; Jaké souřadnice má přesný střed scény ve Scratchi?; x: 0, y: 0 *; x: 100, y: 100; x: 240, y: 180; x: -240, y: -180
