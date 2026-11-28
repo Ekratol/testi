@@ -1,5 +1,5 @@
 PREDMET;Informatika
-TRIDA;9
+TRIDA;2
 NADPIS; Scratch - Souřadnice, ovládání, zprávy, podmínky a animace
 
 [VARIANTA A]
