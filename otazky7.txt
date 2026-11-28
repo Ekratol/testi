@@ -1,6 +1,6 @@
-TRIDA;2
 PREDMET;Informatika
-NADPIS;Základy Scratche – lehký test
+TRIDA;2
+NADPIS; iNFORMATIKA 2. stupeň - Základy Scratche
 
 ABCD;1;Co je Scratch?;Textový editor pro psaní dopisů;Programovací prostředí pro skládání bloků*;Program na kreslení tabulek;Internetový vyhledávač
 ABCD;1;Jak se ve Scratchi skládá program?;Psaním dlouhých textových příkazů;Kreslením obrázků;Spojováním barevných bloků*;Zadáváním čísel do tabulky
