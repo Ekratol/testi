@@ -1,0 +1,34 @@
+PREDMET;Informatika
+TRIDA;2
+NADPIS; INFORMATIKA 2. stupeň - Základy Scratche
+
+ABCD;1;Co je Scratch?;Textový editor pro psaní dopisů;Programovací prostředí pro skládání bloků*;Program na kreslení tabulek;Internetový vyhledávač
+ABCD;1;Jak se ve Scratchi skládá program?;Psaním dlouhých textových příkazů;Kreslením obrázků;Spojováním barevných bloků*;Zadáváním čísel do tabulky
+ABCD;1;Jak se nazývá objekt, který vykonává příkazy?;Postava*;Písmo;Soubor;Okno
+ABCD;1;K čemu slouží pódium?;K ukládání hesel;K psaní poznámek;K výběru tiskárny;K zobrazení toho, co program provádí*
+ABCD;1;Kde skládáme bloky do programu?;Na ploše počítače;V oblasti skriptů*;V internetovém prohlížeči mimo Scratch;V nastavení zvuku
+ABCD;1;Jakou barvu mají bloky skupiny Pohyb?;Modrou*;Žlutou;Růžovou;Fialovou
+ABCD;1;Který blok způsobí, že postava udělá krok?;změň kostým;čekej 1 sekund;jdi o 10 kroků*;řekni Ahoj
+ABCD;1;K čemu slouží blok „otoč se o 15 stupňů“?;Změní pozadí;Otočí postavu*;Přehraje zvuk;Uloží projekt
+ABCD;1;Co označuje souřadnice x?;Polohu zleva doprava*;Polohu shora dolů;Hlasitost zvuku;Velikost postavy
+ABCD;1;Kde je střed pódia?;x: 100, y: 100;x: 10, y: 10;x: -100, y: -100;x: 0, y: 0*
+ABCD;1;Jakou barvu mají bloky Události?;Modrou;Žlutou*;Zelenou;Černou
+ABCD;1;Co se stane po kliknutí na zelenou vlajku?;Smaže se postava;Vypne se počítač;Spustí se připravené skripty*;Zavře se Scratch
+ABCD;1;Který blok reaguje na stisk mezerníku?;když stisknuta klávesa mezerník*;jdi o 10 kroků;změň velikost o 10;opakuj 10 krát
+ABCD;1;Jakou barvu mají bloky Vzhled?;Oranžovou;Modrou;Žlutou;Fialovou*
+ABCD;1;Co je kostým postavy?;Zvuk na pozadí;Jedna z podob, ve kterých může být postava zobrazena*;Druh klávesnice;Název projektu
+ABCD;1;Který blok může zobrazit textovou bublinu?;jdi o 10 kroků;opakuj stále;řekni Ahoj! na 2 sekundy*;změň skóre o 1
+ABCD;1;K čemu slouží bloky Zvuk?;K přehrávání zvuků nebo hudby*;K pohybu postavy;K počítání bodů;K výběru pozadí
+ABCD;1;Jak se nazývá opakování příkazů?;Událost;Kostým;Proměnná;Cyklus*
+ABCD;1;Co udělá blok „opakuj 10 krát“?;Provede vložené příkazy desetkrát*;Provede příkaz jednou;Smaže všechny bloky;Změní barvu pódia
+ABCD;1;Která skupina obsahuje blok „opakuj stále“?;Vzhled;Řízení*;Zvuk;Pohyb
+ABCD;1;K čemu slouží blok „čekej 1 sekund“?;Změní postavu;Uloží hru;Pozastaví provádění programu na jednu sekundu*;Přidá bod
+ABCD;1;K čemu slouží podmínka?;K rozhodnutí podle toho, zda něco platí*;K přehrávání hudby;K přejmenování postavy;K uložení obrázku
+ABCD;1;Jaké odpovědi může mít jednoduchá podmínka?;Velká a malá;Rychlá a pomalá;Modrá a červená;Ano a ne*
+ABCD;1;Co znamená blok „když … tak“?;Vždy smaž postavu;Příkaz se provede, pokud je podmínka splněna*;Opakuj příkaz desetkrát;Přehraj zvuk
+ABCD;1;Co navíc nabízí podmínka „když … tak / jinak“?;Dvě možnosti podle toho, zda podmínka platí*;Pouze změnu barvy;Uložení projektu;Pohyb o deset kroků
+ABCD;1;Co je proměnná?;Druh postavy;Zvukový efekt;Místo, do kterého program ukládá hodnotu*;Pozadí pódia
+ABCD;1;K čemu se hodí proměnná Skóre?;K výběru kostýmu;K ukládání počtu získaných bodů*;K otáčení postavy;K přehrávání zvuku
+ABCD;1;Co udělá příkaz „nastav skóre na 0“?;Přidá deset bodů;Skryje skóre;Ukončí program;Nastaví hodnotu skóre na nulu*
+ABCD;1;Co udělá příkaz „změň skóre o 1“?;Zvýší hodnotu skóre o jeden*;Sníží skóre o deset;Změní kostým;Otočí postavu
+ABCD;1;Který příkaz se hodí pro zvýšení počtu bodů po kliknutí na postavu?;opakuj stále;změň skóre o 1*;otoč se o 15 stupňů;čekej 1 sekund
