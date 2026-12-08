@@ -1,0 +1,24 @@
+PREDMET;Informatika
+TRIDA;2
+NADPIS;INFORMATIKA 2. stupeň - Scratch: Pohyb
+
+ABCD;1;Jakou barvu mají ve Scratchi bloky pro pohyb?;Modrou*;Zelenou;Žlutou;Fialovou
+ABCD;2;Co udělá blok „dopředu o 10 kroků“?;Posune postavu o 10 kroků ve směru jejího natočení*;Otočí postavu o 10 stupňů;Posune postavu vždy nahoru;Zmenší postavu o 10 %
+ABCD;3;Jak se ve Scratchi posune postava směrem dozadu (couvání)?;Zadáme záporné číslo do bloku dopředu (např. -10)*;Použijeme blok „couvej“;Otočíme obrazovku;Musíme postavu smazat
+ABCD;4;Který blok otočí postavu po směru hodinových ručiček?;Otoč se doprava o 15 stupňů*;Otoč se doleva o 15 stupňů;Dopředu o 15 kroků;Skoč na náhodnou pozici
+ABCD;5;Jakou hodnotu v stupních musíme zadat, aby se postava otočila čelem vzad (úplně dozadu)?;180*;90;45;360
+ABCD;6;Co se stane, když se postava otočí o 360 stupňů?;Udělá celou otočku a kouká stejným směrem jako na začátku*;Otočí se doleva;Zmizí z obrazovky;Otočí se vzhůru nohama
+ABCD;7;Který blok okamžitě přenese postavu na jinou pozici bez viditelného pohybu?;Skoč na x: ... y: ...*;Klouzej 1 sekundu na x: ... y: ...;Dopředu o 10 kroků;Otoč se směrem k ukazateli myši
+ABCD;8;Jaký je rozdíl mezi blokem „skoč na“ a blokem „klouzej“?;„Skoč na“ přesune postavu okamžitě, „klouzej“ ji přesouvá plynule za určitý čas*;Žádný, oba dělají to samé;„Klouzej“ funguje jen na ledě;„Skoč na“ postavu smaže
+ABCD;9;Kterou souřadnicí se ve Scratchi určuje vodorovná poloha postavy (vlevo a vpravo)?;Souřadnicí X*;Souřadnicí Y;Souřadnicí Z;Úhlem natočení
+ABCD;10;Kterou souřadnicí se ve Scratchi určuje svislá poloha postavy (nahoru a dolů)?;Souřadnicí Y*;Souřadnicí X;Velikostí postavy;Číslo kostýmu
+ABCD;11;Jaké souřadnice má přesný střed scény (plátna) ve Scratchi?;x: 0, y: 0*;x: 100, y: 100;x: -100, y: 0;x: 50, y: 50
+ABCD;12;Kterým směrem se postava pohne, když použijeme blok „změň x o 10“?;Doprava*;Doleva;Nahoru;Dolů
+ABCD;13;Kterým směrem se postava pohne, když použijeme blok „změň y o -10“?;Dolů*;Nahoru;Doprava;Doleva
+ABCD;14;Co udělá blok „když narazíš na okraj, odraz se“?;Otočí postavu v opačném směru, pokud se dotkne kraje scény*;Ukončí celý program;Zastaví postavu na okraji;Zmenší postavu na polovinu
+ABCD;15;Který blok způsobí, že se postava bude stále dívat za kurzorem (šipkou)?;Ukaž směrem k ukazatel myši*;Skoč na ukazatel myši;Dopředu o 10 kroků;Nastav styl otáčení
+ABCD;16;Jaký směr ve stupních znamená ve Scratchi směr rovně doprava?;90*;0;180;-90
+ABCD;17;Jaký směr ve stupních znamená ve Scratchi směr rovně nahoru?;0*;90;180;-90
+ABCD;18;Co dělá blok „skoč na náhodnou pozici“?;Přemístí postavu na libovolné náhodné místo na scéně*;Vrátí postavu vždy doprostřed;Otočí postavu na náhodný úhel;Změní barvu postavy
+ABCD;19;Který blok zabrání tomu, aby se postava při otáčení doleva postavila vzhůru nohama?;Nastav styl otáčení na vlevo-vpravo*;Když narazíš na okraj, odraz se;Skoč na x: 0 y: 0;Změň y o 10
+ABCD;20;Kde na obrazovce najdeme aktuální souřadnice X a Y vybrané postavy?;Pod scénou v panelu vlastností postavy*;V menu Soubor;V záložce Zvuky;Nikde, musíme je vypočítat
