@@ -1,0 +1,24 @@
+PREDMET;Informatika
+TRIDA;2
+NADPIS;INFORMATIKA 2. stupeň - Scratch: Vlastnosti postavy
+
+ABCD;1;Kde ve Scratchi najdeme seznam vlastností vybrané postavy?;V panelu vlastností postavy pod scénou*;V nabídce Soubor;V seznamu zvuků;Pouze v editoru kostýmů
+ABCD;2;Která vlastnost určuje velikost postavy?;Velikost*;Směr;Hlasitost;Souřadnice Y
+ABCD;3;Co udělá nastavení velikosti postavy na 50 %?;Zmenší postavu na polovinu původní velikosti*;Zvětší postavu na dvojnásobek;Otočí postavu o 50 stupňů;Zprůhlední postavu
+ABCD;4;Která vlastnost určuje, kam je postava natočená?;Směr*;Kostým;Velikost;Jméno
+ABCD;5;Co se stane, když u postavy vypneme viditelnost?;Postava zmizí ze scény, ale zůstane součástí projektu*;Postava se úplně smaže;Postava se zmenší;Postava se přesune doprostřed
+ABCD;6;Který blok znovu zobrazí skrytou postavu?;Ukaž se*;Skryj se;Změň velikost o 10;Přepni kostým na další
+ABCD;7;Který blok postavu skryje?;Skryj se*;Ukaž se;Skoč na náhodnou pozici;Změň barvu
+ABCD;8;Co je kostým postavy ve Scratchi?;Vzhled, který může postava právě mít*;Zvuk, který postava přehrává;Místo, kde postava stojí;Rychlost pohybu postavy
+ABCD;9;K čemu slouží blok „změň kostým na“?;Nastaví postavě vybraný kostým*;Změní jméno postavy;Změní její polohu;Skryje postavu
+ABCD;10;Co udělá blok „další kostým“?;Přepne postavu na následující kostým v seznamu*;Vytvoří novou postavu;Zvětší postavu;Otočí postavu o 90 stupňů
+ABCD;11;Jak můžeme změnit jméno postavy?;Přepsáním jejího názvu v panelu vlastností*;Změnou kostýmu;Použitím bloku „dopředu o 10 kroků“;Kliknutím na zelenou vlajku
+ABCD;12;Co znamená efekt duch u postavy?;Postava se stává průhlednější*;Postava se začne otáčet;Postava změní kostým;Postava se zvětší
+ABCD;13;Jak dosáhneme toho, aby postava nebyla vůbec vidět pomocí grafického efektu?;Nastavíme efekt duch na 100*;Nastavíme velikost na 100;Nastavíme směr na 100;Změníme souřadnici X na 100
+ABCD;14;Který blok odstraní grafické efekty postavy?;Zruš grafické efekty*;Skryj se;Další kostým;Nastav velikost na 100
+ABCD;15;Co udělá blok „nastav velikost na 100 %“?;Nastaví velikost postavy na původní velikost*;Zvětší postavu na 100násobek;Nastaví průhlednost na 100 %;Přesune postavu na souřadnice 100, 100
+ABCD;16;Jaký je rozdíl mezi postavou a kostýmem?;Postava je objekt v projektu a kostým je jeden z jejích vzhledů*;Postava je zvuk a kostým je pohyb;Je to stejné označení pro totéž;Kostým určuje polohu na scéně
+ABCD;17;Kde upravujeme vzhled kostýmu postavy?;V kartě Kostýmy*;V kartě Zvuky;V nabídce Soubor;V panelu souřadnic scény
+ABCD;18;Co se stane, když postavě přidáme další kostým?;Postava bude mít další vzhled, mezi kterými lze přepínat*;Vznikne automaticky nová scéna;Postava se smaže;Změní se její jméno
+ABCD;19;K čemu slouží volba stylu otáčení „vlevo-vpravo“?;Postava se při změně směru převrací jen vodorovně a neotáčí se vzhůru nohama*;Postava se otáčí pouze po směru hodinových ručiček;Postava se vůbec nemůže otočit;Postava se při pohybu zmenšuje
+ABCD;20;Co určuje vlastnost „viditelnost“?;Zda je postava na scéně zobrazena, nebo skryta*;Jak rychle se postava pohybuje;Jaký zvuk postava vydává;Kolik má postava kostýmů
